@@ -627,11 +627,13 @@ function renderDetail(r) {
 
 qEl.addEventListener('input', (e) => {
   query = e.target.value;
+  selectedIdx = -1;
   render();
 });
 clearBtn.addEventListener('click', () => {
   query = '';
   qEl.value = '';
+  selectedIdx = -1;
   render();
   qEl.focus();
 });
